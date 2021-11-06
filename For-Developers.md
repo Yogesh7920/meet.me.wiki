@@ -1,3 +1,4 @@
+# Development Environment
 Before we start writing a line of code, we need to set up our development environment.
 Following are the tools and technologies we are using for development.
 
@@ -5,3 +6,4 @@ Following are the tools and technologies we are using for development.
 * .NET core (We are using c-sharp).
 * **IDE**: You can use any IDE of your choice but **Visual Studio** 2019 (or latest) is recommended. 
 
+# Understanding the code structure
